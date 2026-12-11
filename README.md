@@ -31,6 +31,7 @@ portfolio/
 ├── index.html
 ├── README.md
 ├── .gitignore
+├── .gitattributes
 ├── assets/
 │   ├── resume.pdf
 │   ├── icons/
