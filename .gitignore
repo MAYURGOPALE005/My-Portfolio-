@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+coverage/
+dist/
+build/
+node_modules/
+
+# Local environment files (keep example templates shareable)
+.env
+.env.*
+!.env.example
