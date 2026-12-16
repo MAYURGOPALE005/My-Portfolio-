@@ -61,7 +61,7 @@
 
   /* ---------- 3. TYPING ANIMATION -------------------------------------- */
   var typingEl = $("#typing");
-  var titles = ["Python Developer", "Django Developer", "B.Sc. IT Undergraduate", "Backend Enthusiast"];
+  var titles = ["Python Django Developer", "Backend Developer", "Full-Stack Python Developer", "B.Sc. IT Undergraduate"];
   var typingStarted = false;
 
   function startTyping() {
